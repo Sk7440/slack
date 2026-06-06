@@ -1,0 +1,560 @@
+* {
+  font-family:
+    Slack-Circular, "Helvetica Neue", Helvetica, "Segoe UI", Tahoma, Arial,
+    sans-serif;
+  margin: 0;
+  padding: 0;
+  /* cursor: pointer; */
+  box-sizing: border-box;
+  /* border: 1px solid;  */
+  scroll-behavior: smooth;
+}
+section {
+  min-height: 100%;
+  width: 100%;
+  /* border: 10px solid; */
+  /* padding: 40px 10px; */
+}
+img {
+  cursor: pointer;
+}
+section h1 {
+  font-size: 70px;
+  text-align: center;
+}
+.gradient-text {
+  background: linear-gradient(90deg, blue, skyblue, purple);
+  background-clip: text;
+  color: transparent;
+}
+section h3 {
+  font-size: 20px;
+  text-align: center;
+  font-weight: lighter;
+  margin-top: 10px;
+}
+section button {
+  margin-top: 20px;
+}
+section .button1 {
+  width: 300px;
+  height: 50px;
+}
+section .button2 {
+  /* width: 300px; */
+  height: 50px;
+}
+section #images {
+  margin-left: 170px;
+  display: inline-block;
+}
+#images p {
+  font-weight: lighter;
+  color: grey;
+  font-size: 12px;
+  display: inline-block;
+}
+#images img {
+  color: gray;
+  margin-left: 50px;
+  margin-top: 30px;
+}
+#fivebuttons {
+  width: max-content;
+  margin: auto;
+}
+#fivebuttons button {
+  margin-left: 20px;
+  height: 40px;
+  width: 250px;
+  font-size: 20px;
+  font-weight: bolder;
+  background-color: white;
+  color: purple;
+  border: 0.5px solid rgba(163, 90, 163, 0.479);
+  border-radius: 20px;
+}
+#fivebuttons button:hover {
+  background-color: rgba(241, 167, 241, 0.479);
+}
+#secondpart {
+  width: 100%;
+  margin-top: 20px;
+  height: 1000px;
+  background-color: rgb(82, 2, 82);
+  color: white;
+}
+#secondpart ul,
+img {
+  margin-top: 50px;
+}
+#secondpart ul {
+  height: 450px;
+  width: 450px;
+
+  border-radius: 15px;
+  margin-left: 50px;
+  background-color: white;
+  color: purple;
+  display: inline-block;
+}
+#secondpart ul li {
+  margin-left: 30px;
+  font-weight: bold;
+  list-style: none;
+  margin-top: 50px;
+}
+
+#secondpart h1 {
+  padding-top: 100px;
+  text-align: center;
+}
+
+button {
+  border-radius: 5px;
+  border: none;
+}
+html,
+body {
+  width: 100%;
+  /* height: 100%; */
+}
+nav {
+  height: 85px;
+  width: 1250px;
+  border-radius: 40px;
+  margin-left: 55px;
+  margin-right: 70px;
+  margin-top: 10px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  background-color: white;
+  box-shadow: 0px 0px 20px 2px lightgray;
+  /* box-shadow: horizontal vertical spread thickness black; */
+}
+nav ul {
+  display: inline-block;
+  vertical-align: top;
+  height: 100%;
+}
+nav ul li {
+  height: 100%;
+  font-weight: bolder;
+  padding-top: 30px;
+
+  position: relative;
+  margin-left: 20px;
+  display: inline-block;
+}
+.fa-magnifying-glass {
+  margin-left: 100px;
+  vertical-align: top;
+  margin-top: 10px;
+}
+
+.signin {
+  margin-left: 10px;
+  font-size: 17px;
+  background-color: white;
+  border: none;
+  /* vertical-align: middle; */
+  margin-top: 10px;
+}
+.button1 {
+  margin-left: 10px;
+
+  color: purple;
+  transition: all 0.3s;
+  vertical-align: top;
+  background-color: white;
+  height: 40px;
+  font-weight: 550;
+  width: 145px;
+  box-shadow: 0px 0px 0px 0px purple;
+}
+.button2 {
+  background-color: rgba(128, 0, 128, 0.87);
+  color: white;
+  height: 40px;
+  width: 145px;
+  margin-left: 15px;
+  vertical-align: top;
+}
+.button1:hover {
+  /* opacity: 1; */
+  box-shadow: 0px 0px 0px 1px purple;
+}
+.button2:hover {
+  background: purple;
+}
+.Featuresdropdown {
+  height: 90vh;
+  box-shadow: 0px 0px 10px 0px grey;
+  top: 0;
+  margin-top: 30px;
+  left: 0;
+  transition: 0.5s;
+  opacity: 0;
+  width: 860px;
+  visibility: hidden;
+  position: absolute;
+  background-color: white;
+}
+.list:hover .Featuresdropdown {
+  /* rotate: 360deg; */
+  visibility: visible;
+  opacity: 1;
+  top: 50px;
+}
+.Solutiondropdown {
+  border-radius: 5px;
+  display: inline-block;
+  height: 80vh;
+  box-shadow: 0px 0px 10px 0px grey;
+  top: 0;
+  margin-top: 30px;
+  left: 0;
+  transition: 0.5s;
+  opacity: 0;
+  width: 900px;
+  visibility: hidden;
+  position: absolute;
+  background-color: white;
+}
+.bydepartment {
+  height: 100%;
+  width: 200px;
+}
+.byindustry {
+  height: 100%;
+  margin-left: 70px;
+  width: 170px;
+
+  vertical-align: top;
+  display: inline-block;
+}
+.rightsideindustry {
+  display: inline-block;
+  height: 100%;
+
+  margin-left: 200px;
+  width: 251px;
+  background-color: rgba(223, 185, 223, 0.623);
+}
+.rightsideindustry ul {
+  height: 100%;
+  width: 100px;
+}
+.rightsideindustry img {
+  /* vertical-align: top; */
+  height: 50%;
+  width: 100%;
+  object-fit: cover;
+}
+.Solutiondropdown ul {
+  vertical-align: top;
+}
+.Solutiondropdown ul li:hover {
+  color: blue;
+  cursor: z;
+  text-decoration: underline;
+}
+.Solutiondropdown h4 {
+  padding: 10px 10px;
+}
+.Solutiondropdown ul li {
+  height: max-content;
+  vertical-align: top;
+  font-size: 17px;
+  font-weight: lighter;
+}
+
+.list:hover .Solutiondropdown {
+  /* rotate: 360deg; */
+  visibility: visible;
+  opacity: 1;
+  top: 50px;
+}
+.list:hover .fa-chevron-down {
+  rotate: 180deg;
+}
+.fa-chevron-down {
+  font-size: 10px;
+}
+.Resourcesdropdown {
+  height: 65vh;
+  box-shadow: 0px 0px 10px 0px grey;
+  top: 0;
+  margin-top: 30px;
+  font-size: 15px;
+  font-weight: lighter;
+  left: -240px;
+  transition: 0.5s;
+  opacity: 0;
+  width: 750px;
+  visibility: hidden;
+  position: absolute;
+  background-color: white;
+}
+
+#Knowledgesection{
+  overflow: hidden;
+
+}
+.list:hover .Resourcesdropdown {
+  /* rotate: 360deg; */
+  visibility: visible;
+  opacity: 1;
+  top: 50px;
+}
+.Resourcesdropdown ul li:hover {
+  cursor: pointer;
+  text-decoration: underline;
+  color: blue;
+}
+.stickybuttons {
+  z-index: 999;
+  width: 550px;
+  margin: auto;
+  box-shadow: 0px 0px 10px 0px;
+  margin-top: 30px;
+  vertical-align: top;
+  position: sticky;
+  top: 110px;
+  left: 0;
+  border-radius: 50px;
+  background-color: rgb(237, 202, 241);
+}
+.stickybuttons button a {
+  color: rgb(82, 2, 82);
+  text-decoration: none;
+}
+.stickybuttons button {
+  margin-bottom: 15px;
+  font-weight: 800;
+  margin-left: 25px;
+  font-size: 14px;
+  border-radius: 50px;
+  background-color: rgba(221, 160, 221, 0);
+  padding: 10px 20px;
+  color: rgb(82, 2, 82);
+  height: 40px;
+}
+.stickybuttons button:hover {
+  background-color: plum;
+}
+.Knowledgesection h1 {
+  padding-top: 50px;
+}
+.beforeimage h3 {
+  font-weight: bolder;
+  margin-top: 50px;
+  color: rgb(54, 3, 54);
+  padding-left: 100px;
+  /* display: inline-block; */
+  width: max-content;
+  text-align: left;
+}
+.beforeimage {
+  width: max-content;
+  display: inline-block;
+  /* margin: auto; */
+}
+.beforeimage p {
+  font-size: 20px;
+  margin-top: 20px;
+  padding-left: 100px;
+  width: max-content;
+  padding-bottom: 15px;
+  text-align: justify;
+}
+.beforeimage a {
+  padding-left: 100px;
+  text-decoration: none;
+}
+#Knowledgesection img {
+  height: 680px;
+  vertical-align: top;
+  width: 9000px;
+  object-fit: cover;
+  /* vertical-align: top; */
+  display: inline-block;
+}
+#Peoplesection h1 {
+  margin: 40px 10px;
+}
+#Peoplesection img {
+  height: 680px;
+  vertical-align: top;
+  width: 500px;
+  object-fit: cover;
+  /* vertical-align: top; */
+  display: inline-block;
+}
+#Processsection img {
+  height: 680px;
+  vertical-align: top;
+  width: 480px;
+  /* width: 550px; */
+  object-fit: cover;
+  /* vertical-align: top; */
+  display: inline-block;
+}
+#Processsection {
+  margin: 40px 10px;
+}
+#Platformsection {
+  margin: 40px 10px;
+}
+#Platformsection img {
+  height: 680px;
+  margin-left: 100px;
+  vertical-align: top;
+  width: 690px;
+  object-fit: cover;
+  /* vertical-align: top; */
+  display: inline-block;
+}
+.twobuttons {
+  width: max-content;
+  margin: auto;
+}
+.userinfo {
+  background-color: rgb(73, 3, 73);
+  color: white;
+
+  margin: 30px 0px;
+}
+.userinfo h1 {
+  color: rgb(194, 103, 194);
+  padding: 50px 0px;
+  font-size: 50px;
+}
+.userinfo div {
+  text-align: center;
+  margin-left: 100px;
+  padding: 100px 0px;
+  display: inline-block;
+}
+.stats h1 {
+  margin-left: 80px;
+  font-size: 100px;
+}
+.Aboutusers p,
+h2 {
+  display: inline-block;
+}
+.Aboutusers {
+  display: inline-block;
+}
+.Aboutusers h2 {
+  font-size: 50px;
+  padding-left: 100px;
+  padding-top: 25px;
+}
+#tags {
+  display: inline-block;
+  vertical-align: top;
+  width: max-content;
+  height: max-content;
+  padding: 10px 0px;
+  margin-left: 200px;
+  border-left: 2px solid grey;
+}
+#tags img {
+  /* display: inline; */
+  height: 100px;
+  margin-left: 80px;
+}
+.Aboutusers {
+  padding: 30px 0px;
+}
+
+.box1 {
+  box-shadow: 0px 0px 5px 0px;
+  height: 350px;
+  width: 280px;
+  margin-left: 20px;
+  margin-left: 40px;
+  cursor: pointer;
+  vertical-align: top;
+  transition: 0.5s;
+  display: inline-block;
+}
+.box img {
+  vertical-align: top;
+  object-fit: contain;
+}
+.box1:hover {
+  transform: scale(1.08);
+}
+.box {
+  margin-top: 40px;
+  display: inline-block;
+}
+.box1 p {
+  color: gray;
+  padding: 10px 10px;
+  font-size: 12px;
+}
+.box1 h4 {
+  padding: 10px 10px;
+}
+.box1 button {
+  color: blue;
+  padding: 10px 10px;
+  margin: 15px 20px;
+  background-color: white;
+}
+.fa-arrow-right {
+  vertical-align: middle;
+}
+#paragraph p {
+  color: grey;
+  padding: 70px 20px;
+  font-size: 15px;
+}
+.abovefooter {
+  background-color: rgb(46, 3, 46);
+  color: white;
+  padding: 100px 0px;
+}
+.abovefooter button {
+  margin: 50px 0px;
+  margin-left: 30px;
+}
+.abovefooter .button2 {
+  margin-left: 430px;
+}
+
+.abovefootertwo {
+  padding-top: 120px;
+  vertical-align: bottom;
+  padding-bottom: 20px;
+  border-bottom: 3px solid grey;
+}
+.abovefootertwo h4,
+p {
+  display: inline-block;
+}
+.fa-brands {
+  margin-left: 30px;
+}
+.fa-instagram {
+  margin-left: 850px;
+}
+#lione li {
+  list-style: none;
+  color: grey;
+  padding: 10px;
+}
+#lione {
+  padding: 50px 100px;
+  display: inline-block;
+}
+#lione  li :hover{
+  cursor: pointer;
+  color: blue;
+}
